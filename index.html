@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PANDRISE | 公式サイト</title>
+<meta name="description" content="人間が7割、魔人が3割存在する世界。魔物を魔人に戻す力を持った主人公の物語。新感覚の音ゲー『PANDRISE』公式サイト。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- ===== Opening ===== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__circle"><div class="mc mc--pink"></div></div>
+  <div class="loader__circle loader__circle--inner"><div class="mc mc--white"></div></div>
+  <div class="loader__dragon"><div class="dragon-crest"></div></div>
+  <p class="loader__txt">SUMMONING<span class="loader__dots"></span></p>
+  <p class="loader__pct" id="loaderPct">0</p>
+</div>
+
+<!-- ===== Cursor ===== -->
+<div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+
+<!-- ===== Header ===== -->
+<header class="header" id="header">
+  <a href="#top" class="header__logo js-nav" data-target="0" aria-label="トップへ">
+    <img src="img/logo_white.png" alt="PANDRISE">
+  </a>
+  <button class="header__burger" id="burger" type="button" aria-label="メニュー" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header__nav" id="gnav">
+    <a href="#story" class="js-nav" data-target="1">ストーリー</a>
+    <a href="#world" class="js-nav" data-target="2">世界観</a>
+    <a href="#character" class="js-nav" data-target="3">キャラクター</a>
+    <a href="#game" class="js-nav" data-target="4">ゲーム概要</a>
+    <a href="#rhythm" class="js-nav" data-target="5">体験</a>
+    <div class="lang">
+      <button type="button" class="lang__btn" id="langBtn" aria-expanded="false">JP<i></i></button>
+      <ul class="lang__list" id="langList">
+        <li><button type="button" data-lang="JP" class="is-current">JP</button></li>
+        <li><button type="button" data-lang="EN">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== Pager ===== -->
+<ol class="pager" id="pager" aria-label="ページ">
+  <li><button type="button" data-target="0"><span>TOP</span></button></li>
+  <li><button type="button" data-target="1"><span>01 STORY</span></button></li>
+  <li><button type="button" data-target="2"><span>02 WORLD</span></button></li>
+  <li><button type="button" data-target="3"><span>03 CHARACTER</span></button></li>
+  <li><button type="button" data-target="4"><span>04 GAME</span></button></li>
+  <li><button type="button" data-target="5"><span>05 RHYTHM</span></button></li>
+  <li><button type="button" data-target="6"><span>06 START</span></button></li>
+</ol>
+
+<main class="fp" id="fp">
+
+  <!-- ===== TOP ===== -->
+  <section class="page page--top is-active" id="top" data-title="TOP" data-en="PANDRISE">
+    <div class="page__inner">
+      <div class="kv">
+        <div class="kv__bg"></div>
+        <div class="kv__mc kv__mc--1"><div class="mc mc--pink"></div></div>
+        <div class="kv__mc kv__mc--2"><div class="mc mc--dark"></div></div>
+        <div class="kv__runes" id="kvRunes" aria-hidden="true"></div>
+        <div class="kv__center">
+          <h1 class="kv__logo"><img src="img/logo_color.png" alt="PANDRISE"></h1>
+          <p class="kv__lead">新感覚の音ゲーの世界へ</p>
+        </div>
+        <div class="kv__scroll" aria-hidden="true"><span>SCROLL</span><i></i></div>
+      </div>
+
+      <div class="dl">
+        <div class="dl__inner">
+          <div class="dl__qr dl__qr--pink"><span>QR</span><small>Google Play</small></div>
+          <div class="dl__qr"><span>QR</span><small>App Store</small></div>
+          <div class="dl__btns">
+            <a href="#" class="store store--gp" aria-label="Google Playで今すぐ入手"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19l10-9.5z" fill="#34a853"/><path d="M4 2.5 17 9.8l-3 2.7z" fill="#4285f4"/><path d="M4 21.5 17 14.2l-3-2.7z" fill="#ea4335"/><path d="m17 9.8 3.4 1.9c.8.5.8 1.1 0 1.6L17 14.2 14 12z" fill="#fbbc04"/></svg><b>Google Play</b><em>今すぐ入手！</em></a>
+            <a href="#" class="store store--as" aria-label="App Storeで今すぐ入手"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.8-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><b>App Store</b><em>今すぐ入手！</em></a>
+          </div>
+        </div>
+        <button type="button" class="share js-share" aria-label="このページを共有">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 01 STORY ===== -->
+  <section class="page page--story" id="story" data-title="ストーリー" data-en="STORY" data-steps="2">
+    <div class="page__inner">
+      <div class="story__silhouette" aria-hidden="true"></div>
+      <div class="story__mc" aria-hidden="true"><div class="mc mc--pink"></div></div>
+      <div class="embers" aria-hidden="true"></div>
+      <div class="story">
+        <div class="story__upper">
+        <p class="sec-num">01 — STORY</p>
+        <h2 class="sec-title js-split story__title">ストーリー</h2>
+        <div class="story__body">
+          <p class="story__catch rise">「人間が７割、魔人が３割存在する世界」</p>
+          <p class="story__p rise">魔人は魔法を使うことができる一方で、魔法を使い続けることで魔物に変貌してしまうリスクを抱えている。<br>魔物に変容してしまうと、理性を失い、周囲を傷つけるだけの怪物になってしまい元に戻る手段はない。</p>
+          <p class="story__p rise">いつ魔物になるかわからない魔人たちを恐れた人間は魔人を排斥し、種族間の抗争は激しくなっていく。</p>
+          <p class="story__p rise">そんななか、魔物を魔人に戻すことのできる力を持った主人公は、、</p>
+        </div>
+        </div>
+        <div class="story__end">
+          <p class="story__l1">レジスタンスのリーダーとして仲間たちとともに抗争を収める</p>
+          <p class="story__l2">人助けをする<span class="mist"><span>×</span><span>×</span></span>など奔走するのであった。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 02 WORLD（追加ページ） ===== -->
+  <section class="page page--world" id="world" data-title="世界観" data-en="WORLD">
+    <div class="page__inner">
+      <div class="embers" aria-hidden="true"></div>
+      <div class="world">
+        <div class="world__head">
+          <p class="sec-num">02 — WORLD</p>
+          <h2 class="sec-title js-split">世界観</h2>
+        </div>
+
+        <div class="world__grid">
+          <!-- 人口比 -->
+          <div class="ratio">
+            <h3 class="world__h3">人間 ７ ： 魔人 ３</h3>
+            <ul class="ratio__people" id="ratioPeople" aria-label="10人中7人が人間、3人が魔人"></ul>
+            <div class="ratio__bar"><span class="ratio__human">人間 70%</span><span class="ratio__demon">魔人 30%</span></div>
+            <p class="world__note">魔法を使えるのは魔人だけ。<br>その力は、使うほどに彼らを蝕んでいく。</p>
+          </div>
+
+          <!-- 魔力ゲージ -->
+          <div class="corrupt" id="corrupt" style="--p:0">
+            <h3 class="world__h3">魔力を使うと…？</h3>
+            <div class="corrupt__stage">
+              <div class="corrupt__mc"><div class="mc mc--pink"></div></div>
+              <div class="corrupt__fig">
+                <div class="corrupt__body">
+                  <svg class="octo octo--back" viewBox="0 0 671 758" aria-hidden="true"><g id="octoTentBack"></g></svg>
+                  <img src="img/chara_octomel.png" alt="魔人オクトメル" id="corruptImg">
+                  <svg class="octo" id="octo" viewBox="0 0 671 758" aria-hidden="true">
+                    <g id="octoTent"></g>
+                  </svg>
+                </div>
+              </div>
+              <div class="corrupt__purify" id="purifyFx"><div class="mc mc--white"></div></div>
+            </div>
+            <div class="corrupt__ctrl">
+              <label for="manaRange" class="corrupt__label">魔力使用量 <output id="manaOut">0</output>%</label>
+              <input type="range" id="manaRange" min="0" max="100" value="0" step="1">
+              <p class="corrupt__state" id="corruptState" aria-live="polite">魔人 ― 理性を保っている</p>
+              <button type="button" class="btn-magic" id="purifyBtn" disabled>主人公の力で魔人に戻す</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 03 CHARACTER ===== -->
+  <section class="page page--chara" id="character" data-title="キャラクター" data-en="CHARACTER">
+    <div class="page__inner">
+      <div class="chara" id="chara" style="--theme:#109463;--theme2:#65b796;--bgL:#f0fff9">
+        <div class="chara__bg" aria-hidden="true">
+          <div class="chara__grad"></div>
+          <div class="chara__rays"></div>
+          <div class="chara__emblem"></div>
+          <div class="chara__bigmc"><div class="mc mc--theme"></div></div>
+          <div class="chara__particles"></div>
+          <div class="chara__bigname" id="charaBig">TARLES</div>
+        </div>
+
+        <div class="chara__info">
+          <p class="sec-num sec-num--dark">03 — CHARACTER</p>
+          <h2 class="chara__name swap" id="charaName">タールズ</h2>
+          <p class="chara__role swap" id="charaRole"></p>
+          <p class="chara__desc swap" id="charaDesc"></p>
+          <dl class="chara__spec swap" id="charaSpec"></dl>
+          <div class="select">
+            <h3 class="select__title">キャラクター選択</h3>
+            <p class="select__swipe">← スワイプでも切り替え →</p>
+            <div class="select__bar">
+              <button type="button" class="select__arrow select__arrow--prev" id="charaPrev" aria-label="前のキャラクター"></button>
+              <ul class="select__list" id="charaList"></ul>
+              <button type="button" class="select__arrow select__arrow--next" id="charaNext" aria-label="次のキャラクター"></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="chara__visual" id="charaVisual">
+          <div class="chara__summon" id="charaSummon"><div class="mc mc--theme"></div></div>
+          <div class="chara__flash" id="charaFlash"></div>
+          <div class="chara__imgwrap" id="charaWrap">
+            <img class="chara__shadow" id="charaShadow" src="img/chara_tarles.png" alt="" aria-hidden="true">
+            <img class="chara__img" id="charaImg" src="img/chara_tarles.png" alt="タールズ">
+            <div class="chara__unknown" id="charaUnknown"><div class="mc mc--theme"></div><span>?</span><small>ILLUSTRATION<br>COMING SOON</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 GAME ===== -->
+  <section class="page page--system" id="game" data-title="ホーム画面" data-en="GAME" data-steps="1">
+    <div class="page__inner">
+      <div class="system">
+        <div class="system__stage">
+        <p class="sec-num">04 — GAME</p>
+        <h2 class="sec-title js-split">ホーム画面</h2>
+        <div class="phone" id="phone">
+          <div class="phone__frame">
+            <span class="phone__btn phone__btn--a"></span><span class="phone__btn phone__btn--b"></span>
+            <div class="phone__screen">
+              <div class="phone__island"></div>
+              <ul class="phone__slides" id="slides">
+                <li class="is-current"><img src="img/home_screen.png" alt="ホーム画面"></li>
+              </ul>
+              <div class="phone__glare"></div>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div class="system__copy">
+          <p class="system__c1">設定したお気に入りのキャラクタがお出迎え。</p>
+          <p class="system__c2">細かく表現された世界観をゲームで体験しよう</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 05 RHYTHM（追加ページ） ===== -->
+  <section class="page page--rhythm" id="rhythm" data-title="ノーツ体験" data-en="RHYTHM">
+      <div class="rush" id="rush" aria-hidden="true">
+        <div class="rush__veil"></div>
+        <div class="rush__circle">
+          <div class="rush__base"><div class="mc mc--white"></div></div>
+          <div class="rush__lit" id="rushLit"><div class="mc mc--pink"></div></div>
+          <div class="rush__ring" id="rushRing"></div>
+        </div>
+        <div class="rush__ui">
+          <p class="rush__label">TAP RUSH!</p>
+          <p class="rush__count"><span id="rushCount">0</span><small>/ <span id="rushReq">12</span></small></p>
+          <div class="rush__gauge"><i id="rushGauge"></i></div>
+          <p class="rush__time"><i id="rushTime"></i></p>
+        </div>
+        <div class="skill" id="skill">
+          <div class="skill__rays"></div>
+          <div class="skill__beam"></div>
+          <img class="skill__chara" id="skillChara" src="img/chara_sirius.png" alt="">
+          <div class="skill__flash"></div>
+          <button type="button" class="rush__quit" onclick="document.getElementById('rgQuit').click()">やめる ✕</button>
+          <div class="skill__text"><p class="skill__en">SKILL BURST</p><p class="skill__name" id="skillName">シリウス</p></div>
+        </div>
+      </div>
+    <div class="page__inner">
+      <div class="embers" aria-hidden="true"></div>
+      <div class="rhythm">
+        <div class="rhythm__head">
+          <p class="sec-num">05 — RHYTHM</p>
+          <h2 class="sec-title js-split">ノーツ体験</h2>
+          <p class="rhythm__lead">形がそろった瞬間に叩くノーツと、連打で技を放つ魔法陣ノーツ。左のお手本を見てから、右で実際に遊んでみよう。</p>
+        </div>
+        <div class="rhythm__body">
+          <ul class="nguide" id="nguide">
+            <li><button type="button" class="ng ng--hold" data-type="hold" aria-label="ノーツ長押しを練習">
+              <div class="ng__demo"><div class="n n--hold"><svg viewBox="0 0 120 120"><circle class="n-hold__target" cx="60" cy="60" r="30"/><circle class="n-hold__ring" cx="60" cy="60" r="30"/><circle class="n-hold__arc" cx="60" cy="60" r="38" pathLength="100"/></svg></div><span class="ng__finger" aria-hidden="true"></span><span class="ng__say" aria-hidden="true"><i>押す！</i><i>長押し</i><i>離す！</i></span></div>
+              <div class="ng__txt"><h3>ノーツ長押し</h3><p>円が内側の円に重なったら<b>押す</b> → 青いゲージが一周するまで<b>長押し</b> → 満タンで<b>離す</b></p><span class="ng__try">この形だけ練習 ▶</span></div>
+            </button></li>
+            <li><button type="button" class="ng ng--flick" data-type="flick" aria-label="フリック三角形を練習">
+              <div class="ng__demo"><div class="n n--flick"><svg viewBox="0 0 120 120"><polygon class="n-flick__target" points="60,14 92,70 28,70"/><polygon class="n-flick__fill" points="60,14 92,70 28,70"/></svg></div><span class="ng__finger" aria-hidden="true"></span><span class="ng__say" aria-hidden="true"><i>押す！</i><i>上フリック</i><i></i></span></div>
+              <div class="ng__txt"><h3>フリック三角形</h3><p>塗りの三角形が枠に重なった瞬間に<b>押して上にフリック</b></p><span class="ng__try">この形だけ練習 ▶</span></div>
+            </button></li>
+            <li><button type="button" class="ng ng--star" data-type="star" aria-label="星形（スキル魔法陣）を練習">
+              <div class="ng__demo"><div class="n n--rush"><div class="rushdemo__base"><div class="mc mc--white"></div></div><div class="rushdemo__lit"><div class="mc mc--pink"></div></div><div class="rushdemo__flash"></div></div><span class="ng__finger" aria-hidden="true"></span><span class="ng__say" aria-hidden="true"><i>連打！</i><i>発動！</i><i></i></span></div>
+              <div class="ng__txt"><h3>星形（スキル魔法陣）</h3><p>画面いっぱいに薄い魔法陣が出たら<b>連打</b>！ 中央から光が満ちると、キャラクターが<b>技を放つ</b></p><span class="ng__try">この形だけ練習 ▶</span></div>
+            </button></li>
+            <li><button type="button" class="ng ng--square" data-type="square" aria-label="四角形を練習">
+              <div class="ng__demo"><div class="n n--square"><svg viewBox="0 0 120 120"><rect class="n-sq__a" x="35" y="35" width="50" height="50"/><rect class="n-sq__b" x="35" y="35" width="50" height="50"/></svg></div><span class="ng__finger" aria-hidden="true"></span><span class="ng__say" aria-hidden="true"><i>押す！</i><i></i><i></i></span></div>
+              <div class="ng__txt"><h3>四角形</h3><p>ひし形の四角が回転し、<b>1つの四角形にそろった瞬間</b>に押す</p><span class="ng__try">この形だけ練習 ▶</span></div>
+            </button></li>
+          </ul>
+          <div class="rg" id="rg">
+            <div class="rg__field" id="rgField" role="button" tabindex="0" aria-label="ノーツ演奏エリア。Spaceで押す、長押し、上キーでフリック">
+              <div class="rg__mc"><div class="mc mc--pink"></div></div>
+              <div class="rg__note" id="rgNote"></div>
+              <p class="rg__hint" id="rgHint"></p>
+              <p class="rg__judge" id="rgJudge" aria-live="polite"></p>
+              <p class="rg__combo" id="rgCombo"></p>
+              <button type="button" class="rg__quit" id="rgQuit">やめる ✕</button>
+              <div class="rg__startbox">
+                <button type="button" class="btn-magic rg__start" id="rgStart">ALL NOTES START</button>
+                <p class="rg__keys">スマホ：タップ／長押し／上にスワイプ<br>PC：Space（押す・長押し・連打）／↑キー（フリック）</p>
+              </div>
+            </div>
+            <dl class="rg__score">
+              <div><dt>SCORE</dt><dd id="rgScore">0</dd></div>
+              <div><dt>MAX COMBO</dt><dd id="rgMax">0</dd></div>
+              <div><dt>PERFECT</dt><dd id="rgPerfect">0</dd></div>
+              <div><dt>MISS</dt><dd id="rgMiss">0</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 06 START (CTA / Footer) ===== -->
+  <section class="page page--cta" id="start" data-title="はじめよう" data-en="START">
+    <div class="page__inner">
+      <div class="cta">
+        <div class="cta__mc"><div class="mc mc--white"></div></div>
+        <nav class="cta__nav" aria-label="フッターナビ">
+          <button type="button" class="cta__top" data-target="0" aria-label="TOPへ">
+            <svg viewBox="0 0 860 72" aria-hidden="true">
+              <polygon class="t1" points="0,0 28,0 68,72 0,72"/>
+              <polygon class="t2" points="48,0 148,0 188,72 88,72"/>
+              <polygon class="t3" points="168,0 648,0 688,72 208,72"/>
+              <polygon class="t2" points="668,0 768,0 808,72 708,72"/>
+              <polygon class="t1" points="788,0 860,0 860,72 828,72"/>
+            </svg>
+            <span>TOP</span>
+          </button>
+          <div class="cta__btns">
+            <button type="button" data-target="1">ストーリー</button>
+            <button type="button" data-target="2">世界観</button>
+            <button type="button" data-target="3">キャラクター</button>
+            <button type="button" data-target="4">ゲーム画面</button>
+            <button type="button" data-target="5">ノーツ体験</button>
+          </div>
+        </nav>
+        <h2 class="cta__title js-split">新感覚の音ゲーの世界へ</h2>
+        <p class="cta__sub">魔法の世界があなたを待っている。</p>
+        <div class="cta__stores">
+          <a href="#" class="store store--dark" aria-label="Google Playで今すぐ入手"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19l10-9.5z" fill="#34a853"/><path d="M4 2.5 17 9.8l-3 2.7z" fill="#4285f4"/><path d="M4 21.5 17 14.2l-3-2.7z" fill="#ea4335"/><path d="m17 9.8 3.4 1.9c.8.5.8 1.1 0 1.6L17 14.2 14 12z" fill="#fbbc04"/></svg><b>Google Play</b><em>今すぐ入手！</em></a>
+          <div class="cta__xx" aria-hidden="true"><span>×</span><span>×</span><span>×</span><span>×</span></div>
+          <a href="#" class="store store--as" aria-label="App Storeで今すぐ入手"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.8-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><b>App Store</b><em>今すぐ入手！</em></a>
+        </div>
+        <button type="button" class="share share--cta js-share" aria-label="このページを共有"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+      </div>
+      <footer class="footer"><small>&copy; PANDRISE PROJECT</small></footer>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Page transition（魔法陣） ===== -->
+<div class="trans" id="trans" aria-hidden="true">
+  <div class="trans__veil"></div>
+  <div class="trans__mc trans__mc--outer"><div class="mc mc--pink"></div></div>
+  <div class="trans__mc trans__mc--inner"><div class="mc mc--white"></div></div>
+  <div class="trans__dragon"><div class="dragon-crest"></div></div>
+  <div class="trans__burst"></div>
+  <div class="trans__content">
+    <p class="trans__num" id="transNum">01</p>
+    <p class="trans__en" id="transEn">STORY</p>
+    <p class="trans__title" id="transTitle">ストーリー</p>
+    <span class="trans__line"></span>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="mistFilter" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="noise">
+      <animate attributeName="baseFrequency" dur="6s" values="0.03;0.05;0.03" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="7"/>
+  </filter>
+  <filter id="corruptFilter" x="-20%" y="-20%" width="140%" height="140%">
+    <feTurbulence type="turbulence" baseFrequency="0.02" numOctaves="2" seed="8" result="n">
+      <animate attributeName="seed" dur="1.2s" values="1;8;3;9;1" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap id="corruptDisp" in="SourceGraphic" in2="n" scale="0"/>
+  </filter>
+</svg>
+
+<script src="js/main.js"></script>
+</body>
+</html>
